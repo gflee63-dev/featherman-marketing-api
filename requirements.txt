@@ -1,0 +1,6 @@
+
+fastapi
+uvicorn
+google-ads
+google-auth-oauthlib
+python-dotenv
